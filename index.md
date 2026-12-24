@@ -76,6 +76,10 @@ Beyond research, I serve as the Graduate Course Instructor for AT 102 - Aviation
 <div class="cv-section">
 
   <div class="cv-row">
+    - American Association of Airport Executives (AAAE) Certified Member (C.M.)
+  </div>
+
+  <div class="cv-row">
     - FAA Part 107 Remote Pilot Certificate
   </div>
 
